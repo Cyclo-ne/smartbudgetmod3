@@ -1,0 +1,19 @@
+
+Metodología SmartBudget
+
+En la entrega final de SmartBudget, he implementado una arquitectura modular inspirada en SMACSS para la organización lógica y la metodología BEM  para la creación de clases CSS. Esta elección permite que los componentes sean independientes del contexto y fácilmente reutilizables, reduciendo la especificidad y evitando conflictos entre estilos.
+
+ El proyecto se estructuró separando las responsabilidades de diseño. Se definieron estilos de Base (reseteo y tipografía Quicksand), estilos de Layout (para .main-header) y estilos de Componentes (para el bloque .btn-smart).
+
+Se utilizaron Variables centralizando el aspecto, destacando el uso del color Coral y el crema de fondo, asegurando que cualquier cambio global se realice desde un solo punto del código.
+
+
+Análisis BEM en el Proyecto: Se aplicó una nomenclatura coherente que identifica claramente la función de cada elemento en el HTML:
+	•	Bloques: Se identifican de forma independiente como .main-header y .btn-smart.
+	•	Elementos: Se utilizaron guiones bajos dobles para partes dependientes, como .header__nav y .header__menu-toggle, facilitando la lectura del árbol DOM.
+	•	Modificadores: Se emplearon guiones dobles para variantes de estilo, específicamente en los botones: .btn-smart--primary para la acción principal y .btn-smart--outline para las secundarias.
+	
+
+Para la adaptabilidad del sitio, se integraron Media Queries directamente en los módulos correspondientes. Se implementó un menú de navegación responsivo que utiliza una clase de estado de SMACSS denominada .is-active. Este estado es controlado mediante un script de JavaScript que alterna clases para transformar el icono de hamburguesa en una "X" (.open) y desplegar el menú, garantizando una experiencia de usuario óptima en dispositivos móviles, como se puede apreciar en las capturas asociadas en la entrega del proyecto.
+
+	

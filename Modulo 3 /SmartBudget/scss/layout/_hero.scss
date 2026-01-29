@@ -1,0 +1,15 @@
+.hero {
+    display: flex;
+    align-items: center;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        text-align: center;
+        
+        &__image {
+            order: 2; // imagen bajo texto
+            width: 100%;
+            margin-top: 2rem;
+        }
+    }
+}

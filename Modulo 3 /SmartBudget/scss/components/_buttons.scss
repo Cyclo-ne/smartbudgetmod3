@@ -1,0 +1,60 @@
+/* Estilos para botones SmartBudget (Look Monefy) */
+
+.btn-smart {
+    display: inline-block;
+    padding: 12px 32px;
+    border-radius: $border-radius-lg; // 30px
+    font-family: $font-main;
+    font-weight: 700;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    outline: none;
+
+    /* Botón Principal (Coral) */
+    &--primary {
+        background-color: $primary-coral;
+        color: $white;
+        box-shadow: $shadow-soft;
+
+        &:hover {
+            background-color: darken($primary-coral, 5%);
+            transform: translateY(-2px);
+            color: $white;
+            text-decoration: none;
+            box-shadow: 0 12px 35px rgba($primary-coral, 0.25);
+        }
+
+        &:active {
+            transform: translateY(0);
+        }
+    }
+    
+
+    /* Botón Contorno (Outline) */
+    &--outline {
+        background-color: transparent;
+        border: 2px solid $primary-coral;
+        color: $primary-coral;
+
+        &:hover {
+            background-color: $primary-coral;
+            color: $white;
+            text-decoration: none;
+        }
+    }
+
+    /* Versión para el Login */
+    &.w-100 {
+        width: 100%;
+        display: block;
+    }
+}
+
+button.btn-smart {
+    appearance: none;
+    -webkit-appearance: none;
+}

@@ -1,0 +1,14 @@
+.login-card {
+    width: 90%; // 90% ancho en celulares
+    max-width: 400px; // mximo 400px en PC
+    margin: 0 auto;
+    padding: 2rem;
+
+    @media (max-width: 480px) {
+        padding: 1.5rem;
+        
+        h2 {
+            font-size: 1.5rem; // Letra más pequeña en móvil
+        }
+    }
+}

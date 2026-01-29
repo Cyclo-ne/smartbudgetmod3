@@ -1,0 +1,182 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fffbf2;
+  font-family: "Quicksand", sans-serif;
+  color: #4a4a4a;
+  line-height: 1.6;
+}
+
+.main-header {
+  background-color: #ffffff;
+  width: 100%;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.main-header .container {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.main-header a.d-flex {
+  text-decoration: none !important;
+}
+
+.header-logo {
+  height: 45px;
+  width: auto;
+  max-width: 180px;
+  -o-object-fit: contain;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+.header-logo:hover {
+  transform: scale(1.05);
+}
+@media (max-width: 992px) {
+  .header-logo {
+    height: 38px;
+  }
+}
+
+.logo-text {
+  color: #ff9e7d !important;
+  font-weight: 700;
+  font-size: 1.4rem;
+  font-family: "Quicksand", sans-serif;
+  margin-left: 10px;
+}
+@media (max-width: 480px) {
+  .logo-text {
+    font-size: 1.1rem;
+  }
+}
+
+/* navegador responsivo */
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.header__nav a {
+  text-decoration: none;
+}
+@media (max-width: 992px) {
+  .header__nav {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    z-index: 999;
+    gap: 10px;
+  }
+  .header__nav.is-active {
+    display: flex;
+  }
+  .header__nav .btn-smart {
+    width: 100%;
+    text-align: center;
+  }
+}
+.header__menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+}
+.header__menu-toggle span {
+  width: 100%;
+  height: 3px;
+  background-color: #ff9e7d;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  transform-origin: left;
+}
+@media (max-width: 992px) {
+  .header__menu-toggle {
+    display: flex;
+  }
+}
+.header__menu-toggle.open span:nth-child(1) {
+  transform: rotate(45deg);
+}
+.header__menu-toggle.open span:nth-child(2) {
+  opacity: 0;
+}
+.header__menu-toggle.open span:nth-child(3) {
+  transform: rotate(-45deg);
+}
+
+/* Estilos para botones SmartBudget (Look Monefy) */
+.btn-smart {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-family: "Quicksand", sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+  outline: none;
+  /* Botón Principal (Coral) */
+  /* Botón Contorno (Outline) */
+  /* Versión para el Login */
+}
+.btn-smart--primary {
+  background-color: #ff9e7d;
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(255, 158, 125, 0.15);
+}
+.btn-smart--primary:hover {
+  background-color: rgb(255, 138.9730769231, 99.5);
+  transform: translateY(-2px);
+  color: #ffffff;
+  text-decoration: none;
+  box-shadow: 0 12px 35px rgba(255, 158, 125, 0.25);
+}
+.btn-smart--primary:active {
+  transform: translateY(0);
+}
+.btn-smart--outline {
+  background-color: transparent;
+  border: 2px solid #ff9e7d;
+  color: #ff9e7d;
+}
+.btn-smart--outline:hover {
+  background-color: #ff9e7d;
+  color: #ffffff;
+  text-decoration: none;
+}
+.btn-smart.w-100 {
+  width: 100%;
+  display: block;
+}
+
+button.btn-smart {
+  -moz-appearance: none;
+  appearance: none;
+  -webkit-appearance: none;
+} /*# sourceMappingURL=main.css.map */
